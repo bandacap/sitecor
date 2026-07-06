@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Les Pass · Corazen</title>
+        <meta name="description" content="Trois Pass pour rejoindre Corazen, le social club hybride des 40 ans et plus. CoraLien, CoraZien, CoraMien. Entretien gratuit avec Valérie avant tout engagement.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="corazen.js"></script>
+        <link rel="stylesheet" href="corazen.css">
+        <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+    </head>
+    <body class="bg-cream text-ink">
+        <header data-page="tarifs" class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-ink/10">
+            <nav class="max-w-7xl mx-auto h-[68px] px-4 sm:px-5 lg:px-8 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 shrink-0">
+                    <a href="index.html" class="flex items-center gap-2"> <span class="font-display text-2xl font-600 tracking-tight">Corazen</span> <span class="hidden md:inline text-[11px] uppercase tracking-[0.22em] text-muted">par Valérie Garcia</span> </a>
+                    <a href="index.html" aria-label="Accueil" class="inline-flex items-center gap-1.5 px-3 h-9 rounded-full border border-ink/15 hover:bg-ink hover:text-cream-lt transition text-[12px] text-ink-soft"> <i class="ph ph-house text-[14px]"></i> <span class="hidden sm:inline">Accueil</span> </a>
+                </div>
+                <ul class="hidden lg:flex items-center gap-7 text-[14px] text-ink-soft">
+                    <li>
+                        <a data-nav="histoire" href="histoire.html" class="hover:text-ink transition">Mon histoire</a>
+                    </li>
+                    <li>
+                        <a data-nav="methode" href="methode.html" class="hover:text-ink transition">La méthode</a>
+                    </li>
+                    <li>
+                        <a data-nav="programme" href="programme.html" class="hover:text-ink transition">Le club</a>
+                    </li>
+                    <li>
+                        <a data-nav="temoignages" href="temoignages.html" class="hover:text-ink transition">Témoignages</a>
+                    </li>
+                    <li>
+                        <a data-nav="tarifs" href="tarifs.html" class="hover:text-ink transition">Les Pass</a>
+                    </li>
+                    <li>
+                        <a data-nav="faq" href="faq.html" class="hover:text-ink transition">FAQ</a>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                    <a href="#offres" class="btn-primary inline-flex items-center gap-2 rounded-full px-4 sm:px-5 h-10 sm:h-11 text-[13px] sm:text-[14px] font-500 transition"> <span class="hidden sm:inline">Rejoindre Corazen</span> <span class="sm:hidden">Rejoindre</span> <i class="ph ph-arrow-up-right text-[16px]"></i> </a>
+                    <button id="menuBtn" aria-label="Menu" class="lg:hidden h-10 w-10 sm:h-11 sm:w-11 grid place-items-center rounded-full border border-ink/15">
+                        <i class="ph ph-list text-[20px]"></i>
+                    </button>
+                </div>
+            </nav>
+            <div id="mobileMenu" class="lg:hidden hidden border-t border-ink/10 bg-cream">
+                <ul class="px-5 py-5 space-y-1 text-[16px]">
+                    <li>
+                        <a data-nav="histoire" href="histoire.html" class="block py-2.5">Mon histoire</a>
+                    </li>
+                    <li>
+                        <a data-nav="methode" href="methode.html" class="block py-2.5">La méthode</a>
+                    </li>
+                    <li>
+                        <a data-nav="programme" href="programme.html" class="block py-2.5">Le club</a>
+                    </li>
+                    <li>
+                        <a data-nav="temoignages" href="temoignages.html" class="block py-2.5">Témoignages</a>
+                    </li>
+                    <li>
+                        <a data-nav="tarifs" href="tarifs.html" class="block py-2.5">Les Pass</a>
+                    </li>
+                    <li>
+                        <a data-nav="faq" href="faq.html" class="block py-2.5">FAQ</a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- HERO -->
+        <section class="page-hero">
+            <div class="max-w-5xl mx-auto px-5 lg:px-8 text-center">
+                <p class="text-[12px] uppercase tracking-[0.24em] text-rose font-500 mb-5 reveal">Nos Pass</p>
+                <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.04] tracking-tight reveal">
+      Ravivez l'étincelle. <em class="display-italic text-rose">Choisissez votre espace.</em> </h1>
+                <p class="mt-6 sm:mt-8 text-base sm:text-lg text-ink-soft leading-relaxed max-w-[58ch] mx-auto reveal">
+      Trois Pass, trois espaces dans l'écosystème Corazen. Tout commence par un entretien gratuit avec Valérie. Aucune pression, juste un vrai dialogue. </p>
+            </div>
+        </section>
+        <!-- TOGGLE + OFFRES -->
+        <section id="offres" class="py-12 sm:py-16 lg:py-20">
+            <div class="max-w-7xl mx-auto px-5 lg:px-8">
+                <div class="flex justify-center mb-10 sm:mb-12 reveal">
+                    <div class="period-toggle">
+                        <button data-period="6mois" class="period-btn">Engagement 6 mois</button>
+                        <button data-period="1an" class="period-btn period-btn-active">
+                            Engagement 1 an
+                            <span class="save-badge">-jusqu'à 33%</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-5 sm:gap-6">
+                    <!-- PASS CORALIEN -->
+                    <div class="bg-cream-lt rounded-xl2 p-6 sm:p-8 border border-ink/10 reveal flex flex-col premium-card">
+                        <div class="pb-5 mb-6 border-b border-ink/10">
+                            <h2 class="font-display text-2xl sm:text-3xl mb-1">Pass CoraLien</h2>
+                            <p class="text-[11px] uppercase tracking-[0.22em] text-muted">L'entrée du club</p>
+                        </div>
+                        <p class="text-ink-soft text-[14px] leading-relaxed mb-6">
+          Pour rencontrer l'écosystème, vous poser et tisser les premiers vrais liens. </p>
+                        <div class="mb-6">
+                            <div class="flex items-baseline gap-2 mb-1">
+                                <span class="font-display text-5xl stat-num price-6mois hidden">29<span class="text-xl align-top">€</span><span class="text-base text-muted ml-1 font-sans">,99</span></span>
+                                <span class="font-display text-5xl stat-num price-1an">24<span class="text-xl align-top">€</span><span class="text-base text-muted ml-1 font-sans">,99</span></span>
+                                <span class="text-muted text-[13px]">/ mois</span>
+                            </div>
+                            <p class="text-muted text-[12px]"> <span class="price-6mois hidden">Soit 179,94€ sur 6 mois</span> <span class="price-1an">Soit 299,88€ sur 12 mois</span> </p>
+                        </div>
+                        <ul class="space-y-2.5 text-[14px] text-ink-soft mb-8 flex-1">
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> Tirage Référentiel du week-end
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> Émissions-débats &amp; ateliers bien-être (replays)
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i>
+                                <ul>
+                                    <li>2 ateliers / jeux de connaissance de soi/ mois</li>
+                                </ul>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> Cercles de Femmes &amp; Cercles d'Hommes
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> Bibliothèque vivante
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> Échanges entre Coraliens 7/7
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i>
+                                <ul>
+                                    <li class="">Apéros-philo hebdomadaire / Café-culture hebdomadaire</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="#meeting" class="btn-ghost inline-flex items-center justify-center gap-2 rounded-full h-12 text-[14px] font-500 transition w-full">
+          Rejoindre Corazen </a>
+                    </div>
+                    <!-- PASS CORAZIEN — recommandé -->
+                    <div class="bg-ink text-cream-lt rounded-xl2 p-6 sm:p-8 border border-rose/30 reveal flex flex-col relative premium-card-dark md:scale-[1.02]">
+                        <span class="absolute -top-3 right-7 bg-rose text-cream-lt text-[11px] uppercase tracking-[0.18em] px-4 py-1.5 rounded-full">Le plus choisi</span>
+                        <div class="pb-5 mb-6 border-b border-cream-lt/10">
+                            <h2 class="font-display text-2xl sm:text-3xl mb-1">Pass CoraZien</h2>
+                            <p class="text-[11px] uppercase tracking-[0.22em] text-blush">Mieux se connaître pour mieux rencontrer</p>
+                        </div>
+                        <p class="text-cream-lt/80 text-[14px] leading-relaxed mb-6">
+          Le vrai parcours de transformation. Pour avancer en profondeur, accompagné(e). </p>
+                        <div class="mb-6">
+                            <div class="flex items-baseline gap-2 mb-1">
+                                <span class="font-display text-5xl stat-num price-6mois hidden">59<span class="text-xl align-top">€</span><span class="text-base text-cream-lt/60 ml-1 font-sans">,99</span></span>
+                                <span class="font-display text-5xl stat-num price-1an">39<span class="text-xl align-top">€</span><span class="text-base text-cream-lt/60 ml-1 font-sans">,99</span></span>
+                                <span class="text-cream-lt/65 text-[13px]">/ mois</span>
+                            </div>
+                            <p class="text-cream-lt/60 text-[12px]"> <span class="price-6mois hidden">Soit 359,94€ sur 6 mois</span> <span class="price-1an">Soit 479,88€ sur 12 mois</span> </p>
+                        </div>
+                        <ul class="space-y-2.5 text-[14px] text-cream-lt/85 mb-8 flex-1">
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-blush text-[18px] mt-0.5 shrink-0"></i> <span>Tout le Pass CoraLien</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-blush text-[18px] mt-0.5 shrink-0"></i> <span>+ 2 ateliers coaching  Référentiel de groupe/mois</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-blush text-[18px] mt-0.5 shrink-0"></i> <span>Bibliothèque Méditations audio</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-blush text-[18px] mt-0.5 shrink-0"></i> <span>Parcours guidé semaine après semaine</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-blush text-[18px] mt-0.5 shrink-0"></i> <span>Accès prioritaire aux séjours immersifs</span>
+                            </li>
+                        </ul>
+                        <a href="#meeting" class="btn-primary inline-flex items-center justify-center gap-2 rounded-full h-12 text-[14px] font-500 transition w-full">
+          Rejoindre Corazen <i class="ph ph-arrow-right text-[16px]"></i> </a>
+                    </div>
+                    <!-- PASS CORAMIEN -->
+                    <div class="bg-cream-lt rounded-xl2 p-6 sm:p-8 border border-ink/10 reveal flex flex-col premium-card">
+                        <div class="pb-5 mb-6 border-b border-ink/10">
+                            <h2 class="font-display text-2xl sm:text-3xl mb-1">Pass CoraMien</h2>
+                            <p class="text-[11px] uppercase tracking-[0.22em] text-muted">S'offrir le changement</p>
+                        </div>
+                        <p class="text-ink-soft text-[14px] leading-relaxed mb-6">
+          Pour aller le plus loin, en intimité avec Valérie. L'accompagnement personnel. </p>
+                        <div class="mb-6">
+                            <div class="flex items-baseline gap-2 mb-1">
+                                <span class="font-display text-5xl stat-num price-6mois hidden">99<span class="text-xl align-top">€</span><span class="text-base text-muted ml-1 font-sans">,99</span></span>
+                                <span class="font-display text-5xl stat-num price-1an">79<span class="text-xl align-top">€</span><span class="text-base text-muted ml-1 font-sans">,99</span></span>
+                                <span class="text-muted text-[13px]">/ mois</span>
+                            </div>
+                            <p class="text-muted text-[12px]"> <span class="price-6mois hidden">Soit 599,94€ sur 6 mois</span> <span class="price-1an">Soit 959,88€ sur 12 mois</span> </p>
+                        </div>
+                        <ul class="space-y-2.5 text-[14px] text-ink-soft mb-8 flex-1">
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> <span>Tout le Pass CoraZien</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> <span>1 coaching individuel "Référentiel &amp; Constellation" / mois</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> <span>Coaching pour vous, ou pour votre nouveau couple</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> <span>Tarifs préférentiels sur les séjours immersifs et le parcours de renaissance sentimentale disponibles sur www.corazen-formation.fr</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="ph ph-check-circle text-rose text-[18px] mt-0.5 shrink-0"></i> <span>
+Cours artistique&nbsp;intuitif (au choix) en ligne</span>
+                            </li>
+                        </ul>
+                        <a href="#meeting" class="btn-ghost inline-flex items-center justify-center gap-2 rounded-full h-12 text-[14px] font-500 transition w-full">
+          Rejoindre Corazen </a>
+                    </div>
+                </div>
+                <!-- MEETING 20 MIN -->
+                <div id="meeting" class="mt-12 bg-blush/50 rounded-xl2 p-6 sm:p-8 flex items-start lg:items-center gap-5 flex-col lg:flex-row reveal">
+                    <span class="h-14 w-14 shrink-0 grid place-items-center rounded-full bg-cream-lt border border-ink/10"> <i class="ph ph-coffee text-rose text-[26px]"></i> </span>
+                    <div class="flex-1">
+                        <h3 class="font-display text-xl sm:text-2xl mb-1">Avant tout engagement, un entretien gratuit avec Valérie.</h3>
+                        <p class="text-ink-soft text-[14.5px] leading-relaxed">
+          20 minutes en visio, sans pression commerciale. Vous posez vos questions, vous sentez si Corazen est juste pour vous. Le Pass se choisit ensemble. </p>
+                    </div>
+                    <a href="mailto:contact@corazen.fr?subject=Entretien 20min" class="btn-primary inline-flex items-center justify-center gap-2 rounded-full h-12 px-6 text-[14px] font-500 transition shrink-0">
+        Réserver mon entretien <i class="ph ph-arrow-right text-[16px]"></i> </a>
+                </div>
+            </div>
+        </section>
+        <!-- COMPARATIF -->
+        <section class="py-16 sm:py-20 lg:py-24 bg-cream-lt">
+            <div class="max-w-5xl mx-auto px-5 lg:px-8">
+                <div class="text-center mb-10 sm:mb-12 reveal">
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight">
+        Voir d'un <em class="display-italic text-rose">coup d'œil</em>. </h2>
+                    <p class="mt-4 text-ink-soft text-[14.5px]">Tout ce qui est inclus dans chaque Pass.</p>
+                </div>
+                <div class="compare-table bg-cream">
+                    <div class="compare-row header" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Inclus dans</div>
+                        <div>CoraLien</div>
+                        <div>CoraZien</div>
+                        <div>CoraMien</div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Tirage Référentiel du jour</div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Émissions-débats &amp; ateliers bien-être</div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Cercles de Femmes &amp; Cercles d'Hommes</div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Échanges entre Coraliens 7/7</div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Ateliers coaching de groupe / mois</div>
+                        <div class="yes">2</div>
+                        <div class="yes">4</div>
+                        <div class="yes">4</div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Bibliothèque vivante</div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Bibliothèque Méditations audio</div>
+                        <div>
+                            <i class="ph ph-minus no"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Parcours guidé semaine par semaine</div>
+                        <div>
+                            <i class="ph ph-minus no"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Coaching individuel "Référentiel &amp; Constellation"</div>
+                        <div>
+                            <i class="ph ph-minus no"></i>
+                        </div>
+                        <div>
+                            <i class="ph ph-minus no"></i>
+                        </div>
+                        <div class="yes">1 / mois</div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Séjours immersifs IRL</div>
+                        <div class="text-[13px] text-muted">Sur inscription</div>
+                        <div class="yes">Accès prioritaire</div>
+                        <div class="yes">Tarifs préférentiels</div>
+                    </div>
+                    <div class="compare-row" style="grid-template-columns:1.6fr 1fr 1fr 1fr;">
+                        <div>Entretien 20min gratuit avec Valérie</div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                        <div>
+                            <i class="ph-fill ph-check-circle yes"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- TÉMOIGNAGE PRIX -->
+                <figure class="mt-10 sm:mt-12 bg-ink text-cream-lt rounded-xl2 p-7 sm:p-10 reveal premium-card-dark">
+                    <div class="flex items-center gap-1 text-blush mb-5">
+                        <i class="ph-fill ph-star text-[15px]"></i>
+                        <i class="ph-fill ph-star text-[15px]"></i>
+                        <i class="ph-fill ph-star text-[15px]"></i>
+                        <i class="ph-fill ph-star text-[15px]"></i>
+                        <i class="ph-fill ph-star text-[15px]"></i>
+                    </div>
+                    <blockquote class="font-display text-2xl sm:text-3xl leading-snug mb-6">
+                        "C'est cher quand on regarde le chiffre. C'est offert quand on regarde ce que ça change dans une vie. Le meilleur investissement que j'aie fait pour moi."
+</blockquote>
+                    <figcaption class="flex items-center gap-3">
+                        <img src="https://i.pravatar.cc/80?img=58" alt="" class="h-12 w-12 rounded-full object-cover">
+                        <div>
+                            <p class="font-500 text-[15px]">Thomas Hervé</p>
+                            <p class="text-[13px] text-cream-lt/65">Cadre, Strasbourg · Pass CoraMien</p>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <!-- PAIEMENT INFO -->
+        <section class="py-16 sm:py-20 lg:py-24">
+            <div class="max-w-5xl mx-auto px-5 lg:px-8">
+                <div class="text-center mb-12 reveal">
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight">
+        Comment ça <em class="display-italic text-rose">se passe</em>. </h2>
+                </div>
+                <div class="grid sm:grid-cols-3 gap-5 sm:gap-6">
+                    <div class="reveal text-center p-6">
+                        <span class="font-display italic text-rose text-4xl block mb-3">01</span>
+                        <h3 class="font-display text-xl mb-2">Entretien 20min</h3>
+                        <p class="text-ink-soft text-[14px] leading-relaxed">Vous discutez en visio avec Valérie. Vous posez vos questions, elle vous oriente vers le Pass juste pour vous.</p>
+                    </div>
+                    <div class="reveal text-center p-6">
+                        <span class="font-display italic text-rose text-4xl block mb-3">02</span>
+                        <h3 class="font-display text-xl mb-2">Vous choisissez</h3>
+                        <p class="text-ink-soft text-[14px] leading-relaxed">CoraLien, CoraZien ou CoraMien. Engagement 6 mois ou 1 an. Paiement sécurisé, possibilité 3x ou 4x.</p>
+                    </div>
+                    <div class="reveal text-center p-6">
+                        <span class="font-display italic text-rose text-4xl block mb-3">03</span>
+                        <h3 class="font-display text-xl mb-2">Accès immédiat</h3>
+                        <p class="text-ink-soft text-[14px] leading-relaxed">Vous rejoignez la communauté des Coraliens, les 2 lives hebdomadaires et tout votre espace personnel.</p>
+                    </div>
+                </div>
+                <div class="mt-12 flex flex-wrap items-center justify-center gap-4 text-muted text-[13px] reveal">
+                    <span class="flex items-center gap-2"><i class="ph ph-lock-key text-[16px]"></i> Paiement 100% sécurisé</span>
+                    <span class="flex items-center gap-2"><i class="ph ph-credit-card text-[16px]"></i> CB, Apple Pay, Google Pay</span>
+                    <span class="flex items-center gap-2"><i class="ph ph-receipt text-[16px]"></i> Facture envoyée par email</span>
+                </div>
+            </div>
+        </section>
+        <!-- MINI FAQ TARIFS -->
+        <section class="py-16 sm:py-20 lg:py-24 bg-cream-lt">
+            <div class="max-w-3xl mx-auto px-5 lg:px-8">
+                <div class="text-center mb-10 reveal">
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight">
+        Questions sur les Pass. </h2>
+                </div>
+                <div class="space-y-3">
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Quelle différence entre les 3 Pass ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Le <strong>CoraLien</strong> est l'entrée du club : vie de la communauté, lives, cercles, ateliers d'introduction. Le <strong>CoraZien</strong> ajoute le vrai parcours de transformation avec 2 ateliers coaching de groupe en plus, le parcours guidé et l'accès prioritaire aux séjours. Le <strong>CoraMien</strong> ajoute en plus 1 coaching individuel mensuel avec Valérie sur le Référentiel et les Constellations. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Pourquoi engagement 6 mois ou 1 an ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Le travail intérieur prend du temps. 6 mois permet d'explorer sérieusement, 1 an permet de transformer durablement (et coûte moins cher par mois). Vous payez chaque mois, pas en une fois. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">L'entretien 20min est-il vraiment gratuit ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Oui, complètement. C'est un vrai dialogue de 20 minutes en visio avec Valérie. Aucune pression, aucune vente forcée. Vous voyez si l'énergie passe, si Corazen est pour vous. Si oui, on choisit ensemble le Pass juste. Si non, vous repartez avec quand même des clés utiles. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Puis-je changer de Pass en cours de route ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Bien sûr. Beaucoup commencent par un CoraLien pour goûter à la vie du club, et passent au CoraZien quand ils sont prêts à entrer dans le parcours de transformation. Vous écrivez à Valérie, c'est fluide. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Puis-je payer en plusieurs fois sans frais ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Les Pass sont déjà mensualisés : vous payez chaque mois pendant 6 ou 12 mois. Pour les séjours immersifs IRL, le paiement en 3x ou 4x sans frais est possible via Stripe ou Klarna. </p>
+                    </details>
+                </div>
+                <div class="text-center mt-10 reveal">
+                    <a href="faq.html" class="inline-flex items-center gap-2 text-rose font-500 hover:gap-3 transition-all text-[15px]">
+        Voir toutes les questions <i class="ph ph-arrow-right text-[16px]"></i> </a>
+                </div>
+            </div>
+        </section>
+        <!-- CTA -->
+        <section class="bg-ink text-cream-lt py-20 sm:py-24 lg:py-28">
+            <div class="max-w-3xl mx-auto px-5 lg:px-8 text-center">
+                <p class="font-display italic text-blush text-xl sm:text-2xl mb-4 reveal">Une seule mission</p>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.05] tracking-tight reveal">
+      Ouvrir le cœur. <em class="display-italic text-blush">Le reste suivra naturellement.</em> </h2>
+                <p class="mt-5 text-base sm:text-lg text-cream-lt/85 max-w-[55ch] mx-auto leading-relaxed reveal">
+      L'entretien de 20 minutes avec Valérie est le bon premier pas. Sans engagement, sans pression. </p>
+                <div class="mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center reveal">
+                    <a href="mailto:contact@corazen.fr?subject=Entretien 20min" class="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition">
+        Réserver mon entretien <i class="ph ph-arrow-right text-[18px]"></i> </a>
+                    <a href="#offres" class="btn-ghost-light inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition">
+        Revoir les Pass </a>
+                </div>
+            </div>
+        </section>
+        <footer class="bg-wine-2 text-cream-lt/70 py-12 sm:py-14">
+            <div class="max-w-7xl mx-auto px-5 lg:px-8">
+                <div class="grid md:grid-cols-12 gap-8">
+                    <div class="md:col-span-5">
+                        <a href="index.html" class="font-display text-3xl text-cream-lt">Corazen</a>
+                        <p class="hero-tagline text-lg mt-1 text-blush">Générateur de liens vrais.</p>
+                        <p class="mt-4 text-[14px] leading-relaxed max-w-[42ch]">
+          Le social club hybride de Valérie Garcia, pour les célibataires de 40 ans et plus orientés culture, spiritualité, jeux et connaissance de soi. </p>
+                    </div>
+                    <div class="md:col-span-3">
+                        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Le club</p>
+                        <ul class="space-y-2 text-[14px]">
+                            <li>
+                                <a href="histoire.html" class="hover:text-cream-lt transition">Mon histoire</a>
+                            </li>
+                            <li>
+                                <a href="methode.html" class="hover:text-cream-lt transition">La méthode</a>
+                            </li>
+                            <li>
+                                <a href="programme.html" class="hover:text-cream-lt transition">Le club</a>
+                            </li>
+                            <li>
+                                <a href="tarifs.html" class="hover:text-cream-lt transition">Les Pass</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-4">
+                        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Restons en contact</p>
+                        <p class="text-[14px] mb-4">contact@corazen.fr</p>
+                        <div class="flex items-center gap-3">
+                            <a href="#" aria-label="Instagram" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-instagram-logo text-[18px]"></i></a>
+                            <a href="#" aria-label="YouTube" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-youtube-logo text-[18px]"></i></a>
+                            <a href="#" aria-label="TikTok" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-tiktok-logo text-[18px]"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-10 sm:mt-12 pt-8 border-t border-cream-lt/10 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between text-[12px]">
+                    <p>© 2026 Corazen. Tous droits réservés.</p>
+                    <div class="flex flex-wrap gap-6">
+                        <a href="#" class="hover:text-cream-lt transition">Mentions légales</a>
+                        <a href="#" class="hover:text-cream-lt transition">CGV</a>
+                        <a href="#" class="hover:text-cream-lt transition">Politique de confidentialité</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

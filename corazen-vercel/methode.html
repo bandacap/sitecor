@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La méthode · Corazen</title>
+<meta name="description" content="La méthode Corazen repose sur trois piliers : le Référentiel de Naissance, les rencontres authentiques et la reconnexion à votre vraie puissance.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="corazen.js"></script>
+<link rel="stylesheet" href="corazen.css">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+</head>
+
+<body class="bg-cream text-ink">
+
+<header data-page="methode" class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-ink/10">
+  <nav class="max-w-7xl mx-auto h-[68px] px-4 sm:px-5 lg:px-8 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-3 shrink-0">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="font-display text-2xl font-600 tracking-tight">Corazen</span>
+        <span class="hidden md:inline text-[11px] uppercase tracking-[0.22em] text-muted">par Valérie Garcia</span>
+      </a>
+      <a href="index.html" aria-label="Accueil" class="inline-flex items-center gap-1.5 px-3 h-9 rounded-full border border-ink/15 hover:bg-ink hover:text-cream-lt transition text-[12px] text-ink-soft">
+        <i class="ph ph-house text-[14px]"></i>
+        <span class="hidden sm:inline">Accueil</span>
+      </a>
+    </div>
+    <ul class="hidden lg:flex items-center gap-7 text-[14px] text-ink-soft">
+      <li><a data-nav="histoire" href="histoire.html" class="hover:text-ink transition">Mon histoire</a></li>
+      <li><a data-nav="methode" href="methode.html" class="hover:text-ink transition">La méthode</a></li>
+      <li><a data-nav="programme" href="programme.html" class="hover:text-ink transition">Le club</a></li>
+      <li><a data-nav="temoignages" href="temoignages.html" class="hover:text-ink transition">Témoignages</a></li>
+      <li><a data-nav="tarifs" href="tarifs.html" class="hover:text-ink transition">Les Pass</a></li>
+      <li><a data-nav="faq" href="faq.html" class="hover:text-ink transition">FAQ</a></li>
+    </ul>
+    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+      <a href="tarifs.html" class="btn-primary inline-flex items-center gap-2 rounded-full px-4 sm:px-5 h-10 sm:h-11 text-[13px] sm:text-[14px] font-500 transition">
+        <span class="hidden sm:inline">Rejoindre Corazen</span>
+        <span class="sm:hidden">Rejoindre</span>
+        <i class="ph ph-arrow-up-right text-[16px]"></i>
+      </a>
+      <button id="menuBtn" aria-label="Menu" class="lg:hidden h-10 w-10 sm:h-11 sm:w-11 grid place-items-center rounded-full border border-ink/15">
+        <i class="ph ph-list text-[20px]"></i>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="lg:hidden hidden border-t border-ink/10 bg-cream">
+    <ul class="px-5 py-5 space-y-1 text-[16px]">
+      <li><a data-nav="histoire" href="histoire.html" class="block py-2.5">Mon histoire</a></li>
+      <li><a data-nav="methode" href="methode.html" class="block py-2.5">La méthode</a></li>
+      <li><a data-nav="programme" href="programme.html" class="block py-2.5">Le club</a></li>
+      <li><a data-nav="temoignages" href="temoignages.html" class="block py-2.5">Témoignages</a></li>
+      <li><a data-nav="tarifs" href="tarifs.html" class="block py-2.5">Les Pass</a></li>
+      <li><a data-nav="faq" href="faq.html" class="block py-2.5">FAQ</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="max-w-5xl mx-auto px-5 lg:px-8 text-center">
+    <p class="text-[12px] uppercase tracking-[0.24em] text-rose font-500 mb-5 reveal">La méthode Corazen</p>
+    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.04] tracking-tight reveal">
+      Trois piliers. <em class="display-italic text-rose">Une transformation</em>.
+    </h1>
+    <p class="mt-6 sm:mt-8 text-base sm:text-lg text-ink-soft leading-relaxed max-w-[62ch] mx-auto reveal">
+      Pas de recettes magiques. Une démarche unique et originale, puissante, qui change durablement votre rapport à l'amour, aux autres et à vous-même.
+    </p>
+    <div class="mt-10 grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto reveal">
+      <a href="#pilier-1" class="bg-cream-lt border border-ink/10 rounded-xl2 p-5 hover:border-rose/40 transition text-left">
+        <span class="font-display italic text-rose text-2xl">01</span>
+        <p class="font-display text-xl mt-2 leading-tight">Le Référentiel</p>
+      </a>
+      <a href="#pilier-2" class="bg-cream-lt border border-ink/10 rounded-xl2 p-5 hover:border-rose/40 transition text-left">
+        <span class="font-display italic text-rose text-2xl">02</span>
+        <p class="font-display text-xl mt-2 leading-tight">Les rencontres</p>
+      </a>
+      <a href="#pilier-3" class="bg-cream-lt border border-ink/10 rounded-xl2 p-5 hover:border-rose/40 transition text-left">
+        <span class="font-display italic text-rose text-2xl">03</span>
+        <p class="font-display text-xl mt-2 leading-tight">La puissance</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PILIER 1 -->
+<section id="pilier-1" class="py-20 sm:py-24 lg:py-32 bg-wine text-cream-lt relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div class="lg:col-span-6 reveal">
+        <span class="font-display italic text-blush text-2xl mb-4 block">Pilier 01</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight mb-6">
+          Le Référentiel de Naissance. Se reconnaître.
+        </h2>
+        <p class="text-cream-lt/85 leading-relaxed mb-5 text-[15px] sm:text-base">
+          L'outil central de la méthode. Une cartographie intime révélée à partir de votre date de naissance, qui prend appui sur un support symbolique : le <strong class="text-cream-lt font-500">Tarot de Marseille</strong>, contenant tous les archétypes de l'humanité.
+        </p>
+        <p class="text-cream-lt/85 leading-relaxed mb-5 text-[15px] sm:text-base">
+          Ce n'est ni religieux, ni ésotérique : c'est <em class="font-display italic">spirituel et philosophique</em>. Un miroir d'une précision rare, conçu par <strong class="text-cream-lt font-500">Georges Colleuil</strong>, auprès de qui Valérie s'est formée pendant 5 ans (3 mémoires, praticienne et formatrice certifiée).
+        </p>
+        <p class="text-cream-lt/85 leading-relaxed mb-8 text-[15px] sm:text-base">
+          Vous découvrez pourquoi vous tombez sur les mêmes profils depuis des années, vos mécanismes de défense dans la relation, ce qui vous fait vibrer vraiment, ce qui vous éteint, et où sont vos zones d'angle mort.
+        </p>
+        <ul class="space-y-3 text-[15px] text-cream-lt/90">
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-blush text-[20px] mt-0.5"></i> Vos schémas relationnels compris</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-blush text-[20px] mt-0.5"></i> Vos vrais besoins en amour (souvent oubliés)</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-blush text-[20px] mt-0.5"></i> Vos signaux d'alerte (épuisement, dévalorisation)</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-blush text-[20px] mt-0.5"></i> Votre signature de désir authentique</li>
+        </ul>
+      </div>
+      <div class="lg:col-span-6 reveal">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1502139214982-d0ad755818d8?q=80&w=1200&auto=format&fit=crop"
+               alt="" class="w-full aspect-[4/5] object-cover rounded-xl2">
+          <div class="absolute inset-0 bg-gradient-to-tr from-wine via-transparent to-transparent rounded-xl2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PILIER 2 -->
+<section id="pilier-2" class="py-20 sm:py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div class="lg:col-span-6 reveal order-2 lg:order-1">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=1200&auto=format&fit=crop"
+             alt="" class="w-full aspect-[4/5] object-cover rounded-xl2">
+      </div>
+      <div class="lg:col-span-6 reveal order-1 lg:order-2">
+        <span class="font-display italic text-rose text-2xl mb-4 block">Pilier 02</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight mb-6">
+          Créer des rencontres authentiques, des liens profonds.
+        </h2>
+        <p class="text-ink-soft leading-relaxed mb-5 text-[15px] sm:text-base">
+          Sortir des <em class="font-display italic">scripts de séduction illusoires</em>. Sortir de la superficialité et du <em class="font-display italic">vide culturel des apps</em>. Apprendre à créer une vraie connexion, dès le premier échange, en ligne ou dans la vraie vie.
+        </p>
+        <p class="text-ink-soft leading-relaxed mb-8 text-[15px] sm:text-base">
+          On vous apprend à reconnaître les personnes vraies, à filtrer sans jugement, à dire ce que vous pensez sans plomber l'instant, à poser vos limites si besoin, et à créer ce moment rare où l'autre se sent vraiment vu et entendu.
+        </p>
+        <ul class="space-y-3 text-[15px] text-ink-soft">
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Le coaching pour mieux vous connaître et communiquer</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> L'animation ludique pour briser la glace en sécurité</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> L'écoute active, la communication bienveillante</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Repérer (et fuir) les drapeaux rouges</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Découvrir de nouveaux univers et lieux</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PILIER 3 -->
+<section id="pilier-3" class="py-20 sm:py-24 lg:py-32 bg-blush/40">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div class="lg:col-span-6 reveal">
+        <span class="font-display italic text-rose text-2xl mb-4 block">Pilier 03</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight mb-6">
+          Se reconnecter à son énergie. Retrouver son pouvoir personnel.
+        </h2>
+        <p class="text-ink-soft leading-relaxed mb-5 text-[15px] sm:text-base">
+          La pièce maîtresse. Parce qu'aucune méthode ne fonctionnera durablement si vous ne vous appartenez pas. Ce pilier vous ramène à vous : à votre confiance, à votre désir, à votre magnétisme naturel.
+        </p>
+        <p class="text-ink-soft leading-relaxed mb-8 text-[15px] sm:text-base">
+          Vous devenez cette personne qui n'a plus besoin de l'attention des autres pour exister. Et paradoxalement, <em class="font-display italic text-ink">c'est cette femme, c'est cet homme, que les vrais aiment.</em>
+        </p>
+        <ul class="space-y-3 text-[15px] text-ink-soft">
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Devenir magnétique de l'intérieur pour rayonner à l'extérieur</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Sortir des dépendances affectives</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Retrouver votre corps, vos sensations, votre désir</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Identifier les blessures qui sabotent vos relations</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Définir l'image de soi qui vous correspond aujourd'hui</li>
+        </ul>
+      </div>
+      <div class="lg:col-span-6 reveal">
+        <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1200&auto=format&fit=crop"
+             alt="" class="w-full aspect-[4/5] object-cover rounded-xl2">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVANT / APRÈS -->
+<section class="py-20 sm:py-24 lg:py-32">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 reveal">
+      <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight">
+        Ce qui change <em class="display-italic text-rose">vraiment</em>.
+      </h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5 sm:gap-6">
+      <div class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-7 sm:p-9">
+        <p class="text-[12px] uppercase tracking-[0.22em] text-muted mb-5">Avant Corazen</p>
+        <ul class="space-y-4 text-[15px] text-ink-soft">
+          <li class="flex items-start gap-3"><i class="ph ph-x text-muted text-[20px] mt-0.5"></i> Vous swipez en zombie, sans vrai désir</li>
+          <li class="flex items-start gap-3"><i class="ph ph-x text-muted text-[20px] mt-0.5"></i> Vous tombez toujours sur le même profil toxique</li>
+          <li class="flex items-start gap-3"><i class="ph ph-x text-muted text-[20px] mt-0.5"></i> Vous donnez trop, trop vite, à des inconnus</li>
+          <li class="flex items-start gap-3"><i class="ph ph-x text-muted text-[20px] mt-0.5"></i> Vous oscillez entre espoir naïf et cynisme amer</li>
+          <li class="flex items-start gap-3"><i class="ph ph-x text-muted text-[20px] mt-0.5"></i> Vous ne savez plus ce que vous voulez vraiment</li>
+        </ul>
+      </div>
+      <div class="reveal bg-wine text-cream-lt rounded-xl2 p-7 sm:p-9">
+        <p class="text-[12px] uppercase tracking-[0.22em] text-blush mb-5">Avec Corazen</p>
+        <ul class="space-y-4 text-[15px] text-cream-lt/90">
+          <li class="flex items-start gap-3"><i class="ph ph-check text-blush text-[20px] mt-0.5"></i> Vous savez ce qui vous fait vibrer vraiment</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check text-blush text-[20px] mt-0.5"></i> Vous filtrez sans culpabilité, vous choisissez</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check text-blush text-[20px] mt-0.5"></i> Vous attirez des personnes alignées, profondes</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check text-blush text-[20px] mt-0.5"></i> Vous êtes ancré, magnétique, libre</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check text-blush text-[20px] mt-0.5"></i> Vous créez (enfin) des relations qui durent</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CE QUE CE N'EST PAS -->
+<section class="py-16 sm:py-20 lg:py-24 bg-cream-lt">
+  <div class="max-w-4xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-10 sm:mb-12 reveal">
+      <p class="text-[12px] uppercase tracking-[0.24em] text-rose font-500 mb-4">Pour lever les doutes</p>
+      <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight">
+        Ce que Corazen <em class="display-italic text-rose">n'est pas</em>.
+      </h2>
+      <p class="mt-5 text-ink-soft text-[15px] sm:text-base max-w-[55ch] mx-auto leading-relaxed">
+        Vous avez probablement déjà été déçu(e). Voici ce que vous ne trouverez jamais ici.
+      </p>
+    </div>
+    <ul class="cross-list bg-cream rounded-xl2 px-6 sm:px-8 border border-ink/10 reveal premium-card">
+      <li><i class="ph ph-x-circle"></i> Du coaching en séduction ou des techniques de drague</li>
+      <li><i class="ph ph-x-circle"></i> Un programme ésotérique, religieux ou ritualiste</li>
+      <li><i class="ph ph-x-circle"></i> Une promesse de "trouver l'amour en 30 jours chrono"</li>
+      <li><i class="ph ph-x-circle"></i> Une thérapie psychologique (mais peut la compléter)</li>
+      <li><i class="ph ph-x-circle"></i> Un programme générique applicable à n'importe qui sans distinction</li>
+      <li><i class="ph ph-x-circle"></i> Un cours passif que vous regardez sans rien pratiquer</li>
+      <li><i class="ph ph-x-circle"></i> Une communauté toxique de "winners" qui se vantent</li>
+    </ul>
+    <p class="mt-8 text-center text-ink-soft text-[15px] reveal max-w-[55ch] mx-auto">
+      Corazen est un travail intérieur profond, des outils concrets, et une communauté vivante. <span class="font-display italic text-ink">Le reste, on vous l'épargne.</span>
+    </p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-ink text-cream-lt py-20 sm:py-24 lg:py-28">
+  <div class="max-w-3xl mx-auto px-5 lg:px-8 text-center">
+    <p class="font-display italic text-blush text-xl sm:text-2xl mb-4 reveal">Une seule mission</p>
+    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.05] tracking-tight reveal">
+      Ouvrir le cœur. <em class="display-italic text-blush">Le reste suivra naturellement.</em>
+    </h2>
+    <p class="mt-5 text-base sm:text-lg text-cream-lt/85 max-w-[55ch] mx-auto leading-relaxed reveal">
+      Vous voulez voir si la méthode est juste pour vous ? Réservez 20 minutes gratuites avec Valérie, sans engagement.
+    </p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center reveal">
+      <a href="mailto:contact@corazen.fr?subject=Entretien 20min" class="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition">
+        Réserver mon entretien
+        <i class="ph ph-arrow-right text-[18px]"></i>
+      </a>
+      <a href="programme.html" class="btn-ghost-light inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition">
+        Découvrir le club
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-wine-2 text-cream-lt/70 py-12 sm:py-14">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid md:grid-cols-12 gap-8">
+      <div class="md:col-span-5">
+        <a href="index.html" class="font-display text-3xl text-cream-lt">Corazen</a>
+        <p class="hero-tagline text-lg mt-1 text-blush">Générateur de liens vrais.</p>
+        <p class="mt-4 text-[14px] leading-relaxed max-w-[42ch]">
+          Le social club hybride de Valérie Garcia, pour les célibataires de 40 ans et plus orientés culture, spiritualité, jeux et connaissance de soi.
+        </p>
+      </div>
+      <div class="md:col-span-3">
+        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Le club</p>
+        <ul class="space-y-2 text-[14px]">
+          <li><a href="histoire.html" class="hover:text-cream-lt transition">Mon histoire</a></li>
+          <li><a href="methode.html" class="hover:text-cream-lt transition">La méthode</a></li>
+          <li><a href="programme.html" class="hover:text-cream-lt transition">Le club</a></li>
+          <li><a href="tarifs.html" class="hover:text-cream-lt transition">Les Pass</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-4">
+        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Restons en contact</p>
+        <p class="text-[14px] mb-4">contact@corazen.fr</p>
+        <div class="flex items-center gap-3">
+          <a href="#" aria-label="Instagram" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-instagram-logo text-[18px]"></i></a>
+          <a href="#" aria-label="YouTube" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-youtube-logo text-[18px]"></i></a>
+          <a href="#" aria-label="TikTok" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-tiktok-logo text-[18px]"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-10 sm:mt-12 pt-8 border-t border-cream-lt/10 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between text-[12px]">
+      <p>© 2026 Corazen. Tous droits réservés.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="#" class="hover:text-cream-lt transition">Mentions légales</a>
+        <a href="#" class="hover:text-cream-lt transition">CGV</a>
+        <a href="#" class="hover:text-cream-lt transition">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

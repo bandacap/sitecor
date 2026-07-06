@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FAQ · Corazen</title>
+        <meta name="description" content="Toutes les réponses à vos questions sur Corazen : le programme, la méthode, les tarifs, le déroulé pratique.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="corazen.js"></script>
+        <link rel="stylesheet" href="corazen.css">
+        <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+    </head>
+    <body class="bg-cream text-ink">
+        <header data-page="faq" class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-ink/10">
+            <nav class="max-w-7xl mx-auto h-[68px] px-4 sm:px-5 lg:px-8 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 shrink-0">
+                    <a href="index.html" class="flex items-center gap-2"> <span class="font-display text-2xl font-600 tracking-tight">Corazen</span> <span class="hidden md:inline text-[11px] uppercase tracking-[0.22em] text-muted">par Valérie Garcia</span> </a>
+                    <a href="index.html" aria-label="Accueil" class="inline-flex items-center gap-1.5 px-3 h-9 rounded-full border border-ink/15 hover:bg-ink hover:text-cream-lt transition text-[12px] text-ink-soft"> <i class="ph ph-house text-[14px]"></i> <span class="hidden sm:inline">Accueil</span> </a>
+                </div>
+                <ul class="hidden lg:flex items-center gap-7 text-[14px] text-ink-soft">
+                    <li>
+                        <a data-nav="histoire" href="histoire.html" class="hover:text-ink transition">Mon histoire</a>
+                    </li>
+                    <li>
+                        <a data-nav="methode" href="methode.html" class="hover:text-ink transition">La méthode</a>
+                    </li>
+                    <li>
+                        <a data-nav="programme" href="programme.html" class="hover:text-ink transition">Le club</a>
+                    </li>
+                    <li>
+                        <a data-nav="temoignages" href="temoignages.html" class="hover:text-ink transition">Témoignages</a>
+                    </li>
+                    <li>
+                        <a data-nav="tarifs" href="tarifs.html" class="hover:text-ink transition">Les Pass</a>
+                    </li>
+                    <li>
+                        <a data-nav="faq" href="faq.html" class="hover:text-ink transition">FAQ</a>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                    <a href="tarifs.html" class="btn-primary inline-flex items-center gap-2 rounded-full px-4 sm:px-5 h-10 sm:h-11 text-[13px] sm:text-[14px] font-500 transition"> <span class="hidden sm:inline">Rejoindre Corazen</span> <span class="sm:hidden">Rejoindre</span> <i class="ph ph-arrow-up-right text-[16px]"></i> </a>
+                    <button id="menuBtn" aria-label="Menu" class="lg:hidden h-10 w-10 sm:h-11 sm:w-11 grid place-items-center rounded-full border border-ink/15">
+                        <i class="ph ph-list text-[20px]"></i>
+                    </button>
+                </div>
+            </nav>
+            <div id="mobileMenu" class="lg:hidden hidden border-t border-ink/10 bg-cream">
+                <ul class="px-5 py-5 space-y-1 text-[16px]">
+                    <li>
+                        <a data-nav="histoire" href="histoire.html" class="block py-2.5">Mon histoire</a>
+                    </li>
+                    <li>
+                        <a data-nav="methode" href="methode.html" class="block py-2.5">La méthode</a>
+                    </li>
+                    <li>
+                        <a data-nav="programme" href="programme.html" class="block py-2.5">Le club</a>
+                    </li>
+                    <li>
+                        <a data-nav="temoignages" href="temoignages.html" class="block py-2.5">Témoignages</a>
+                    </li>
+                    <li>
+                        <a data-nav="tarifs" href="tarifs.html" class="block py-2.5">Les Pass</a>
+                    </li>
+                    <li>
+                        <a data-nav="faq" href="faq.html" class="block py-2.5">FAQ</a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- HERO -->
+        <section class="page-hero">
+            <div class="max-w-5xl mx-auto px-5 lg:px-8 text-center">
+                <p class="text-[12px] uppercase tracking-[0.24em] text-rose font-500 mb-5 reveal">Vos questions</p>
+                <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.04] tracking-tight reveal">
+      Toutes les <em class="display-italic text-rose">réponses</em>. </h1>
+                <p class="mt-6 sm:mt-8 text-base sm:text-lg text-ink-soft leading-relaxed max-w-[55ch] mx-auto reveal">
+      On a regroupé les questions qu'on nous pose le plus. Si vous ne trouvez pas la vôtre, écrivez-nous. </p>
+                <div class="mt-8 flex flex-wrap gap-2 justify-center text-[13px] reveal">
+                    <a href="#programme" class="px-4 py-2 rounded-full bg-cream-lt border border-ink/10 hover:border-rose/40 transition">Le club</a>
+                    <a href="#methode" class="px-4 py-2 rounded-full bg-cream-lt border border-ink/10 hover:border-rose/40 transition">La méthode</a>
+                    <a href="#tarifs" class="px-4 py-2 rounded-full bg-cream-lt border border-ink/10 hover:border-rose/40 transition">Les Pass</a>
+                    <a href="#pratique" class="px-4 py-2 rounded-full bg-cream-lt border border-ink/10 hover:border-rose/40 transition">Pratique</a>
+                </div>
+            </div>
+        </section>
+        <!-- PROGRAMME -->
+        <section id="programme" class="py-16 sm:py-20 lg:py-24">
+            <div class="max-w-3xl mx-auto px-5 lg:px-8">
+                <div class="mb-10 reveal">
+                    <p class="font-display italic text-rose text-2xl mb-2">01</p>
+                    <h2 class="font-display text-3xl sm:text-4xl leading-tight">À propos du club</h2>
+                </div>
+                <div class="space-y-3">
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Est-ce que je dois déjà être prêt(e) à rencontrer quelqu'un ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Non. Beaucoup nous rejoignent en plein creux, juste après une rupture ou après des années de ras-le-bol. Le club commence par vous, pas par les autres. Vous serez prêt(e) parce que vous aurez fait le travail. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Combien de temps faut-il y consacrer par semaine ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Comptez 2 à 3 heures par semaine pour avancer sereinement. Le club est conçu pour des vies bien remplies. Vous avancez à votre rythme, sans pression. Certains font le parcours en 3 mois, d'autres en 12. C'est OK. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Combien de temps avant de voir des résultats ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Les premières prises de conscience arrivent souvent dès la première ou deuxième semaine, en travaillant le Référentiel. Les changements visibles dans votre vie (manière d'aborder les rencontres, qualité des échanges, paix intérieure) s'installent en général entre le 2e et le 4e mois. Et ça continue d'évoluer ensuite. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Et si je suis introverti(e) ou très réservé(e) ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Le club est pensé pour cela. Vous n'avez aucune obligation de prendre la parole en live, vous pouvez observer, écrire, échanger en privé. Beaucoup de Coraliens introverti(e)s nous disent justement que Corazen est le premier espace où ils se sont sentis en sécurité pour s'exprimer. Vous y allez à votre rythme, vraiment. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Est-ce que c'est aussi pour les hommes ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Pleinement. Le club s'adresse aux célibataires de 40 ans et plus, divorcés ou séparés, femmes et hommes orientés culture, spiritualité, jeux et connaissance de soi. Près de 40% de la communauté est masculine. Vous trouverez des groupes de parole mixtes pour échanger entre femmes et hommes, et <strong>des Cercles d'Hommes</strong> dédiés pour vous livrer entre hommes, en toute confiance. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Comment fonctionnent les séjours immersifs et retraites IRL ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Plusieurs fois par an, nous nous retrouvons IRL dans des lieux choisis. Petits groupes, accompagnement direct par Valérie, ateliers profonds, marches, silence, jeux, repas partagés. Les séjours sont en option (à partir de 690€ tout compris) ou inclus une fois pour la formule Accès à vie. Les membres mensuels y ont accès en priorité. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Vais-je vraiment interagir avec Valérie ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Oui, et tout commence par un entretien gratuit de 20 minutes avec elle, avant toute inscription. Ensuite, Valérie anime elle-même <strong>2 lives en direct par semaine</strong>, fait la mise en lien personnalisée de chaque participant et intervient dans les groupes. Les coachings individuels mensuels sont inclus dans le Pass CoraMien. </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <!-- MÉTHODE -->
+        <section id="methode" class="py-16 sm:py-20 lg:py-24 bg-cream-lt">
+            <div class="max-w-3xl mx-auto px-5 lg:px-8">
+                <div class="mb-10 reveal">
+                    <p class="font-display italic text-rose text-2xl mb-2">02</p>
+                    <h2 class="font-display text-3xl sm:text-4xl leading-tight">Sur la méthode</h2>
+                </div>
+                <div class="space-y-3">
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Qu'est-ce que le Référentiel de Naissance, concrètement ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          C'est un outil de connaissance de soi conçu par <strong>Georges Colleuil</strong>. Il prend appui sur un support symbolique, le <strong>Tarot de Marseille</strong>, qui contient tous les archétypes de l'humanité. À partir de votre date de naissance, il révèle vos schémas amoureux profonds, vos mécanismes de défense, vos vrais besoins et votre signature de désir. <em class="font-display italic">Ce n'est ni religieux ni ésotérique : c'est spirituel et philosophique.</em> Valérie est praticienne et formatrice certifiée (5 ans, 3 mémoires auprès de Georges Colleuil). </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">En quoi Corazen est différent des autres programmes de coaching amoureux ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Pas de techniques de séduction. Pas de scripts manipulatoires. Pas de promesse de "trouver l'homme/la femme de sa vie en 30 jours". Corazen est un travail intérieur profond couplé à des outils concrets. La transformation vient de vous, pas d'une astuce. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Faut-il être célibataire pour s'inscrire ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Pas du tout. De nombreuses personnes en couple suivent Corazen pour réparer ce qui ne va plus, sortir d'une relation toxique ou simplement approfondir leur lien. Le travail est tout aussi utile en couple. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Quelle différence avec une thérapie ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Corazen n'est pas une thérapie et ne la remplace pas. Une thérapie travaille l'histoire psychique, en cabinet, en duo. Corazen est un programme structuré avec un cours, une méthode (le Référentiel), une communauté vivante et des lives. Les deux se complètent très bien : beaucoup de nos membres suivent l'un en parallèle de l'autre, et c'est même recommandé si vous vivez une période difficile. </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <!-- TARIFS -->
+        <section id="tarifs" class="py-16 sm:py-20 lg:py-24">
+            <div class="max-w-3xl mx-auto px-5 lg:px-8">
+                <div class="mb-10 reveal">
+                    <p class="font-display italic text-rose text-2xl mb-2">03</p>
+                    <h2 class="font-display text-3xl sm:text-4xl leading-tight">Les Pass et paiement</h2>
+                </div>
+                <div class="space-y-3">
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Puis-je payer en plusieurs fois ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Oui. La formule Accès à vie peut être réglée en 3x ou 4x sans frais via Stripe ou Klarna. Le mensuel est prélevé chaque mois. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Et si je ne suis pas sûr(e) avant de m'engager ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          C'est exactement pour ça que <strong>l'entretien 20 minutes avec Valérie est gratuit et sans engagement</strong>. Vous prenez rendez-vous, vous discutez en visio, vous posez vos questions, vous sentez si l'énergie passe. Si oui, vous choisissez ensemble le Pass juste pour vous. Si non, vous repartez avec quand même des clés utiles. Aucune pression commerciale. </p>
+                    </details>
+                    <details class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Quelle différence entre engagement 6 mois et 1 an ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Le tarif est plus avantageux sur l'engagement 1 an (jusqu'à 33% d'économie). Le 6 mois permet d'explorer sérieusement, le 1 an permet de transformer durablement. Vous payez chaque mois dans les deux cas, pas en une fois. </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <!-- PRATIQUE -->
+        <section id="pratique" class="py-16 sm:py-20 lg:py-24 bg-cream-lt">
+            <div class="max-w-3xl mx-auto px-5 lg:px-8">
+                <div class="mb-10 reveal">
+                    <p class="font-display italic text-rose text-2xl mb-2">04</p>
+                    <h2 class="font-display text-3xl sm:text-4xl leading-tight">Aspects pratiques</h2>
+                </div>
+                <div class="space-y-3">
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Sur quel support se déroule le programme ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Une plateforme web sécurisée (compatible ordinateur, tablette, mobile) et une application mobile dédiée pour la communauté et les notifications de lives. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Les lives sont à quelle heure ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Généralement en soirée, entre 19h et 21h heure de Paris, en semaine. Les dates sont annoncées au moins 2 semaines à l'avance. Tous les lives sont replayés. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">Mes données sont-elles confidentielles ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Strictement. Tout ce qui se partage dans la communauté est privé et protégé par une charte d'engagement signée par chaque membre. Vos données personnelles sont hébergées en France et conformes au RGPD. </p>
+                    </details>
+                    <details class="reveal bg-cream border border-ink/10 rounded-xl2 p-6 open:border-rose/40">
+                        <summary class="flex items-center justify-between gap-6">
+                            <span class="font-display text-xl leading-snug">J'ai d'autres questions, comment vous contacter ?</span>
+                            <span class="faq-icon h-9 w-9 grid place-items-center rounded-full border border-ink/15 shrink-0"><i class="ph ph-plus text-[16px]"></i></span>
+                        </summary>
+                        <p class="mt-4 text-ink-soft leading-relaxed text-[15px]">
+          Écrivez à <a href="mailto:contact@corazen.fr" class="text-rose underline underline-offset-4">contact@corazen.fr</a>. Nous répondons sous 24h en semaine, souvent plus vite. </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <!-- CTA -->
+        <section class="bg-ink text-cream-lt py-20 sm:py-24 lg:py-28">
+            <div class="max-w-3xl mx-auto px-5 lg:px-8 text-center">
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.05] tracking-tight reveal">
+      Reste une question ? <em class="display-italic text-blush">Écrivez-nous</em>. </h2>
+                <p class="mt-5 text-base sm:text-lg text-cream-lt/85 max-w-[55ch] mx-auto leading-relaxed reveal">
+      Une vraie personne vous répond, généralement dans la journée. </p>
+                <div class="mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center reveal">
+                    <a href="mailto:contact@corazen.fr" class="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition"> <i class="ph ph-envelope-simple text-[18px]"></i>
+        contact@corazen.fr </a>
+                    <a href="tarifs.html" class="btn-ghost-light inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition">
+        Rejoindre Corazen </a>
+                </div>
+            </div>
+        </section>
+        <footer class="bg-wine-2 text-cream-lt/70 py-12 sm:py-14">
+            <div class="max-w-7xl mx-auto px-5 lg:px-8">
+                <div class="grid md:grid-cols-12 gap-8">
+                    <div class="md:col-span-5">
+                        <a href="index.html" class="font-display text-3xl text-cream-lt">Corazen</a>
+                        <p class="hero-tagline text-lg mt-1 text-blush">Générateur de liens vrais.</p>
+                        <p class="mt-4 text-[14px] leading-relaxed max-w-[42ch]">
+          Le social club hybride de Valérie Garcia, pour les célibataires de 40 ans et plus orientés culture, spiritualité, jeux et connaissance de soi. </p>
+                    </div>
+                    <div class="md:col-span-3">
+                        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Le club</p>
+                        <ul class="space-y-2 text-[14px]">
+                            <li>
+                                <a href="histoire.html" class="hover:text-cream-lt transition">Mon histoire</a>
+                            </li>
+                            <li>
+                                <a href="methode.html" class="hover:text-cream-lt transition">La méthode</a>
+                            </li>
+                            <li>
+                                <a href="programme.html" class="hover:text-cream-lt transition">Le club</a>
+                            </li>
+                            <li>
+                                <a href="tarifs.html" class="hover:text-cream-lt transition">Les Pass</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-4">
+                        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Restons en contact</p>
+                        <p class="text-[14px] mb-4">contact@corazen.fr</p>
+                        <div class="flex items-center gap-3">
+                            <a href="#" aria-label="Instagram" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-instagram-logo text-[18px]"></i></a>
+                            <a href="#" aria-label="YouTube" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-youtube-logo text-[18px]"></i></a>
+                            <a href="#" aria-label="TikTok" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-tiktok-logo text-[18px]"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-10 sm:mt-12 pt-8 border-t border-cream-lt/10 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between text-[12px]">
+                    <p>© 2026 Corazen. Tous droits réservés.</p>
+                    <div class="flex flex-wrap gap-6">
+                        <a href="#" class="hover:text-cream-lt transition">Mentions légales</a>
+                        <a href="#" class="hover:text-cream-lt transition">CGV</a>
+                        <a href="#" class="hover:text-cream-lt transition">Politique de confidentialité</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

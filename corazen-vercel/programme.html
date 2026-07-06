@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le club · Corazen</title>
+<meta name="description" content="Le club Corazen : 2 lives hebdomadaires avec Valérie, Cercles de Femmes et d'Hommes, ateliers bien-être animés par les Coraliens, séjours immersifs IRL.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="corazen.js"></script>
+<link rel="stylesheet" href="corazen.css">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+</head>
+
+<body class="bg-cream text-ink">
+
+<header data-page="programme" class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-ink/10">
+  <nav class="max-w-7xl mx-auto h-[68px] px-4 sm:px-5 lg:px-8 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-3 shrink-0">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="font-display text-2xl font-600 tracking-tight">Corazen</span>
+        <span class="hidden md:inline text-[11px] uppercase tracking-[0.22em] text-muted">par Valérie Garcia</span>
+      </a>
+      <a href="index.html" aria-label="Accueil" class="inline-flex items-center gap-1.5 px-3 h-9 rounded-full border border-ink/15 hover:bg-ink hover:text-cream-lt transition text-[12px] text-ink-soft">
+        <i class="ph ph-house text-[14px]"></i>
+        <span class="hidden sm:inline">Accueil</span>
+      </a>
+    </div>
+    <ul class="hidden lg:flex items-center gap-7 text-[14px] text-ink-soft">
+      <li><a data-nav="histoire" href="histoire.html" class="hover:text-ink transition">Mon histoire</a></li>
+      <li><a data-nav="methode" href="methode.html" class="hover:text-ink transition">La méthode</a></li>
+      <li><a data-nav="programme" href="programme.html" class="hover:text-ink transition">Le club</a></li>
+      <li><a data-nav="temoignages" href="temoignages.html" class="hover:text-ink transition">Témoignages</a></li>
+      <li><a data-nav="tarifs" href="tarifs.html" class="hover:text-ink transition">Les Pass</a></li>
+      <li><a data-nav="faq" href="faq.html" class="hover:text-ink transition">FAQ</a></li>
+    </ul>
+    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+      <a href="tarifs.html" class="btn-primary inline-flex items-center gap-2 rounded-full px-4 sm:px-5 h-10 sm:h-11 text-[13px] sm:text-[14px] font-500 transition">
+        <span class="hidden sm:inline">Rejoindre Corazen</span>
+        <span class="sm:hidden">Rejoindre</span>
+        <i class="ph ph-arrow-up-right text-[16px]"></i>
+      </a>
+      <button id="menuBtn" aria-label="Menu" class="lg:hidden h-10 w-10 sm:h-11 sm:w-11 grid place-items-center rounded-full border border-ink/15">
+        <i class="ph ph-list text-[20px]"></i>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="lg:hidden hidden border-t border-ink/10 bg-cream">
+    <ul class="px-5 py-5 space-y-1 text-[16px]">
+      <li><a data-nav="histoire" href="histoire.html" class="block py-2.5">Mon histoire</a></li>
+      <li><a data-nav="methode" href="methode.html" class="block py-2.5">La méthode</a></li>
+      <li><a data-nav="programme" href="programme.html" class="block py-2.5">Le club</a></li>
+      <li><a data-nav="temoignages" href="temoignages.html" class="block py-2.5">Témoignages</a></li>
+      <li><a data-nav="tarifs" href="tarifs.html" class="block py-2.5">Les Pass</a></li>
+      <li><a data-nav="faq" href="faq.html" class="block py-2.5">FAQ</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="max-w-5xl mx-auto px-5 lg:px-8 text-center">
+    <p class="text-[12px] uppercase tracking-[0.24em] text-rose font-500 mb-5 reveal">Le club Corazen</p>
+    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.04] tracking-tight reveal">
+      Avec vous, les autres et <em class="display-italic text-rose">Valérie, en vrai</em>.
+    </h1>
+    <p class="hero-tagline text-xl sm:text-2xl mt-4 reveal">Un club privé, vivant et interactif.</p>
+    <p class="mt-6 sm:mt-8 text-base sm:text-lg text-ink-soft leading-relaxed max-w-[62ch] mx-auto reveal">
+      Un espace sécurisant, ludique et culturel pour un moment rien qu'à vous. Posez-vous, et laissez le monde venir à vous, en toute simplicité, pour rencontrer autrement.
+    </p>
+  </div>
+</section>
+
+<!-- TROIS CADRES -->
+<section class="py-16 sm:py-20 lg:py-28 bg-cream-lt">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-12 sm:mb-14 reveal">
+      <p class="font-display italic text-rose text-2xl mb-2">Trois cadres pour vous nourrir</p>
+      <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight">
+        L'esprit. <em class="display-italic text-rose">L'âme. Le corps.</em>
+      </h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5 sm:gap-6">
+
+      <article class="reveal bg-cream rounded-xl2 p-7 sm:p-8 border border-ink/10 card-hover">
+        <span class="inline-flex items-center justify-center h-12 w-12 rounded-full bg-rose text-cream-lt mb-5">
+          <i class="ph ph-microphone-stage text-[22px]"></i>
+        </span>
+        <h3 class="font-display text-2xl mb-3 leading-tight">Nourrir l'esprit</h3>
+        <p class="text-ink-soft text-[14.5px] leading-relaxed mb-4">
+          Lives, débats culturels et philosophiques. S'ouvrir au nouveau, s'enrichir, découvrir de nouveaux univers.
+        </p>
+        <ul class="space-y-2 text-[13.5px] text-ink-soft">
+          <li class="flex items-center gap-2"><i class="ph ph-check text-rose"></i> Lives en direct hebdomadaires</li>
+          <li class="flex items-center gap-2"><i class="ph ph-check text-rose"></i> Émissions interactives</li>
+          <li class="flex items-center gap-2"><i class="ph ph-check text-rose"></i> Débats culturels &amp; philosophiques</li>
+        </ul>
+      </article>
+
+      <article class="reveal bg-ink text-cream-lt rounded-xl2 p-7 sm:p-8 premium-card-dark relative overflow-hidden">
+        <span class="inline-flex items-center justify-center h-12 w-12 rounded-full bg-blush text-ink mb-5">
+          <i class="ph ph-heart text-[22px]"></i>
+        </span>
+        <h3 class="font-display text-2xl mb-3 leading-tight">Nourrir l'âme</h3>
+        <p class="text-cream-lt/80 text-[14.5px] leading-relaxed mb-4">
+          Coaching de groupe, jeux de connaissance de soi, parcours transformationnel pour mieux se connaître et mieux rencontrer l'autre.
+        </p>
+        <ul class="space-y-2 text-[13.5px] text-cream-lt/85">
+          <li class="flex items-center gap-2"><i class="ph ph-check text-blush"></i> Cercles de Femmes &amp; d'Hommes</li>
+          <li class="flex items-center gap-2"><i class="ph ph-check text-blush"></i> Coaching groupe personnalisé</li>
+          <li class="flex items-center gap-2"><i class="ph ph-check text-blush"></i> Référentiel de Naissance</li>
+        </ul>
+      </article>
+
+      <article class="reveal bg-cream rounded-xl2 p-7 sm:p-8 border border-ink/10 card-hover">
+        <span class="inline-flex items-center justify-center h-12 w-12 rounded-full bg-rose text-cream-lt mb-5">
+          <i class="ph ph-leaf text-[22px]"></i>
+        </span>
+        <h3 class="font-display text-2xl mb-3 leading-tight">Nourrir le corps</h3>
+        <p class="text-ink-soft text-[14.5px] leading-relaxed mb-4">
+          Ateliers bien-être et d'expression artistique, animés par Valérie et les membres contributeurs.
+        </p>
+        <ul class="space-y-2 text-[13.5px] text-ink-soft">
+          <li class="flex items-center gap-2"><i class="ph ph-check text-rose"></i> Alimentation, yoga, peinture...</li>
+          <li class="flex items-center gap-2"><i class="ph ph-check text-rose"></i> Pratiques pour rester en forme</li>
+          <li class="flex items-center gap-2"><i class="ph ph-check text-rose"></i> Méditations audio guidées</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIVES HEBDOMADAIRES -->
+<section class="py-16 sm:py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div class="lg:col-span-6 reveal">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=1200&auto=format&fit=crop"
+             alt="" class="w-full aspect-[4/3] object-cover rounded-xl2">
+      </div>
+      <div class="lg:col-span-6 reveal">
+        <p class="font-display italic text-rose text-2xl mb-4">01 — Les Lives</p>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight mb-6">
+          2 lives hebdomadaires, animés par Valérie.
+        </h2>
+        <p class="text-ink-soft leading-relaxed mb-5 text-[15px] sm:text-base">
+          Valérie anime vos soirées, assure la mise en lien de chaque participant. <em class="font-display italic text-ink">Personne n'est oublié. Chacun est vu et entendu à sa juste valeur.</em>
+        </p>
+        <p class="text-ink-soft leading-relaxed mb-6 text-[15px] sm:text-base">
+          Hot-seat coaching, questions ouvertes, travail collectif profond. Tous les replays sont archivés et consultables à tout moment.
+        </p>
+        <ul class="space-y-3 text-[15px] text-ink-soft">
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> 2 lives en direct chaque semaine</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Mise en lien personnalisée de chaque participant</li>
+          <li class="flex items-start gap-3"><i class="ph ph-check-circle text-rose text-[20px] mt-0.5"></i> Replays archivés, accessibles à tout moment</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNAUTÉ + CERCLES -->
+<section class="py-16 sm:py-20 lg:py-28 bg-blush/40">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+      <div class="lg:col-span-6 reveal order-2 lg:order-1">
+        <p class="font-display italic text-rose text-2xl mb-4">02 — La communauté des Coraliens</p>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight mb-6">
+          Vous n'avancez plus seul(e).
+        </h2>
+        <p class="text-ink-soft leading-relaxed mb-6 text-[15px] sm:text-base">
+          Des groupes interactifs en direct, bienveillants, sécurisants et enrichissants. Vous échangez avec celles et ceux qui ont à cœur de cheminer avec eux-mêmes et de rencontrer l'autre autrement.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="flex items-start gap-3">
+            <i class="ph ph-chats-circle text-rose text-[22px] mt-0.5"></i>
+            <div>
+              <p class="font-500 text-[15px]">Échanges 7/7</p>
+              <p class="text-[13px] text-muted">Une communauté vivante et soutenante</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="ph ph-circles-three text-rose text-[22px] mt-0.5"></i>
+            <div>
+              <p class="font-500 text-[15px]">Groupes de paroles thématiques</p>
+              <p class="text-[13px] text-muted">Femmes et hommes réunis pour jouer, dialoguer</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="ph ph-flower-lotus text-rose text-[22px] mt-0.5"></i>
+            <div>
+              <p class="font-500 text-[15px]">Cercles de Femmes</p>
+              <p class="text-[13px] text-muted">Se livrer entre femmes en toute confiance</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="ph ph-campfire text-rose text-[22px] mt-0.5"></i>
+            <div>
+              <p class="font-500 text-[15px]">Cercles d'Hommes</p>
+              <p class="text-[13px] text-muted">Se livrer entre hommes en toute confiance</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="ph ph-shield-check text-rose text-[22px] mt-0.5"></i>
+            <div>
+              <p class="font-500 text-[15px]">Zéro toxicité</p>
+              <p class="text-[13px] text-muted">Règles du club, rencontres sécurisées</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="ph ph-microphone-stage text-rose text-[22px] mt-0.5"></i>
+            <div>
+              <p class="font-500 text-[15px]">Émissions interactives</p>
+              <p class="text-[13px] text-muted">S'amuser, apprendre, questionner ensemble</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-6 reveal order-1 lg:order-2">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=1200&auto=format&fit=crop"
+             alt="" class="w-full aspect-[4/3] object-cover rounded-xl2">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SÉJOURS IMMERSIFS -->
+<section class="py-16 sm:py-20 lg:py-28 bg-wine text-cream-lt relative overflow-hidden">
+  <div class="absolute inset-0 opacity-15">
+    <img src="https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?q=80&w=1600&auto=format&fit=crop"
+         alt="" class="w-full h-full object-cover">
+  </div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-3xl mb-12 sm:mb-14 reveal">
+      <p class="font-display italic text-blush text-2xl mb-4">03 — Les séjours immersifs</p>
+      <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight mb-6">
+        Sortir de sa zone de confort, <em class="display-italic text-blush">se découvrir autrement</em>.
+      </h2>
+      <p class="text-cream-lt/85 leading-relaxed text-[15px] sm:text-base">
+        Des séjours atypiques en présentiel pour ouvrir le champ des possibles et rencontrer l'amour naturellement, au détour du chemin.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-5 sm:gap-6">
+
+      <article class="reveal bg-wine-2 rounded-xl2 overflow-hidden premium-card-dark">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=900&auto=format&fit=crop"
+               alt="" class="w-full h-full object-cover">
+        </div>
+        <div class="p-7">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-blush">Séjour à thème</span>
+          <h3 class="font-display text-2xl mt-2 mb-3 leading-tight">Retraite Référentiel</h3>
+          <p class="text-cream-lt/80 text-[14px] leading-relaxed">
+            Plonger dans votre Référentiel de Naissance avec Valérie. Travail somatique, méditation, mise en lien profonde.
+          </p>
+        </div>
+      </article>
+
+      <article class="reveal bg-wine-2 rounded-xl2 overflow-hidden premium-card-dark">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?q=80&w=900&auto=format&fit=crop"
+               alt="" class="w-full h-full object-cover">
+        </div>
+        <div class="p-7">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-blush">Entre Coraliens</span>
+          <h3 class="font-display text-2xl mt-2 mb-3 leading-tight">Week-end rencontre</h3>
+          <p class="text-cream-lt/80 text-[14px] leading-relaxed">
+            48h pour vivre ensemble. Ateliers, cercles, jeux, repas partagés. Le terrain où les vraies rencontres se font.
+          </p>
+        </div>
+      </article>
+
+      <article class="reveal bg-wine-2 rounded-xl2 overflow-hidden premium-card-dark">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=900&auto=format&fit=crop"
+               alt="" class="w-full h-full object-cover">
+        </div>
+        <div class="p-7">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-blush">Pour couples formés</span>
+          <h3 class="font-display text-2xl mt-2 mb-3 leading-tight">Love séjour</h3>
+          <p class="text-cream-lt/80 text-[14px] leading-relaxed">
+            Création d'un séjour personnalisé pour votre premier voyage ensemble, si vous avez trouvé l'amour au sein du club.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="mt-10 text-[14px] text-cream-lt/70 text-center reveal">
+      Accès prioritaire pour les Pass CoraZien et CoraMien. Tarifs préférentiels pour le Pass CoraMien et les membres contributeurs.
+    </p>
+  </div>
+</section>
+
+<!-- BONUS + MEETING -->
+<section class="py-16 sm:py-20 lg:py-28">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <p class="font-display italic text-rose text-2xl mb-2">04 — Les bonus</p>
+      <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] tracking-tight">
+        Et aussi.
+      </h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+      <div class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 card-hover">
+        <i class="ph ph-coffee text-rose text-[28px] mb-4 block"></i>
+        <h3 class="font-display text-xl mb-2">Meeting 20min gratuit</h3>
+        <p class="text-ink-soft text-[14px] leading-relaxed">Un entretien gratuit avec Valérie pour répondre à vos attentes (tous Pass, avant ou après l'inscription).</p>
+      </div>
+      <div class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 card-hover">
+        <i class="ph ph-headphones text-rose text-[28px] mb-4 block"></i>
+        <h3 class="font-display text-xl mb-2">Bibliothèque Méditations</h3>
+        <p class="text-ink-soft text-[14px] leading-relaxed">Pratiques guidées par Valérie autour des arcanes du Tarot et de la météo du jour. Et par les membres contributeurs.</p>
+      </div>
+      <div class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 card-hover">
+        <i class="ph ph-bookmark-simple text-rose text-[28px] mb-4 block"></i>
+        <h3 class="font-display text-xl mb-2">Bibliothèque vivante</h3>
+        <p class="text-ink-soft text-[14px] leading-relaxed">Articles, scripts, fiches pratiques mis à jour régulièrement (accès tous les Pass).</p>
+      </div>
+      <div class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 card-hover">
+        <i class="ph ph-map-trifold text-rose text-[28px] mb-4 block"></i>
+        <h3 class="font-display text-xl mb-2">Parcours guidé</h3>
+        <p class="text-ink-soft text-[14px] leading-relaxed">Un chemin clair semaine par semaine, sans vous noyer (Pass CoraZien et CoraMien).</p>
+      </div>
+      <div class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 card-hover">
+        <i class="ph ph-medal text-rose text-[28px] mb-4 block"></i>
+        <h3 class="font-display text-xl mb-2">Coachings individuels</h3>
+        <p class="text-ink-soft text-[14px] leading-relaxed">Sessions privées avec Valérie sur le Référentiel et les Constellations (Pass CoraMien).</p>
+      </div>
+      <div class="reveal bg-cream-lt border border-ink/10 rounded-xl2 p-6 card-hover">
+        <i class="ph ph-users-four text-rose text-[28px] mb-4 block"></i>
+        <h3 class="font-display text-xl mb-2">Devenir contributeur</h3>
+        <p class="text-ink-soft text-[14px] leading-relaxed">Vous avez un savoir-faire à partager (yoga, art, alimentation...) ? Animez une émission et gagnez des bonus au sein du club.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-ink text-cream-lt py-20 sm:py-24 lg:py-28">
+  <div class="max-w-3xl mx-auto px-5 lg:px-8 text-center">
+    <p class="font-display italic text-blush text-xl sm:text-2xl mb-4 reveal">Une seule mission</p>
+    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.05] tracking-tight reveal">
+      Ouvrir le cœur. <em class="display-italic text-blush">Le reste suivra naturellement.</em>
+    </h2>
+    <p class="mt-5 text-base sm:text-lg text-cream-lt/85 max-w-[55ch] mx-auto leading-relaxed reveal">
+      Le club Corazen vous attend. Le premier pas, c'est un entretien 20min gratuit avec Valérie.
+    </p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center reveal">
+      <a href="mailto:contact@corazen.fr?subject=Entretien 20min" class="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition">
+        Réserver mon entretien
+        <i class="ph ph-arrow-right text-[18px]"></i>
+      </a>
+      <a href="tarifs.html" class="btn-ghost-light inline-flex items-center justify-center gap-2 rounded-full px-7 h-14 text-[15px] font-500 transition">
+        Voir les Pass
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-wine-2 text-cream-lt/70 py-12 sm:py-14">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid md:grid-cols-12 gap-8">
+      <div class="md:col-span-5">
+        <a href="index.html" class="font-display text-3xl text-cream-lt">Corazen</a>
+        <p class="hero-tagline text-lg mt-1 text-blush">Générateur de liens vrais.</p>
+        <p class="mt-4 text-[14px] leading-relaxed max-w-[42ch]">
+          Le social club hybride de Valérie Garcia, pour les célibataires de 40 ans et plus orientés culture, spiritualité, jeux et connaissance de soi.
+        </p>
+      </div>
+      <div class="md:col-span-3">
+        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Le club</p>
+        <ul class="space-y-2 text-[14px]">
+          <li><a href="histoire.html" class="hover:text-cream-lt transition">Mon histoire</a></li>
+          <li><a href="methode.html" class="hover:text-cream-lt transition">La méthode</a></li>
+          <li><a href="programme.html" class="hover:text-cream-lt transition">Le club</a></li>
+          <li><a href="tarifs.html" class="hover:text-cream-lt transition">Les Pass</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-4">
+        <p class="text-[12px] uppercase tracking-[0.24em] text-cream-lt/50 mb-4">Restons en contact</p>
+        <p class="text-[14px] mb-4">contact@corazen.fr</p>
+        <div class="flex items-center gap-3">
+          <a href="#" aria-label="Instagram" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-instagram-logo text-[18px]"></i></a>
+          <a href="#" aria-label="YouTube" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-youtube-logo text-[18px]"></i></a>
+          <a href="#" aria-label="TikTok" class="h-10 w-10 grid place-items-center rounded-full border border-cream-lt/15 hover:bg-rose hover:border-rose transition"><i class="ph ph-tiktok-logo text-[18px]"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-10 sm:mt-12 pt-8 border-t border-cream-lt/10 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between text-[12px]">
+      <p>© 2026 Corazen. Tous droits réservés.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="#" class="hover:text-cream-lt transition">Mentions légales</a>
+        <a href="#" class="hover:text-cream-lt transition">CGV</a>
+        <a href="#" class="hover:text-cream-lt transition">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
